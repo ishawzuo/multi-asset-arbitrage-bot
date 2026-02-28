@@ -1,0 +1,48 @@
+{
+  "name": "multi-asset-arbitrage-bot",
+  "version": "1.0.0",
+  "description": "Multi-asset arbitrage bot for Polymarket 15-minute UP/DOWN markets (BTC, ETH, SOL, etc.)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "simulate:btc": "ts-node src/simulate-price-change.ts"
+  },
+  "keywords": [
+    "polymarket",
+    "arbitrage",
+    "trading",
+    "crypto",
+    "bitcoin",
+    "ethereum"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@polymarket/clob-client": "^4.14.0",
+    "axios": "^1.7.9",
+    "ccxt": "^4.2.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.7",
+    "ethers": "^5.8.0",
+    "mongoose": "^8.9.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.10",
+    "@types/ws": "^8.5.13",
+    "@typescript-eslint/eslint-plugin": "^8.22.0",
+    "@typescript-eslint/parser": "^8.22.0",
+    "eslint": "^9.19.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.4.2",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
+
